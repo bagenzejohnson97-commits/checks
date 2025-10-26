@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gamezzone - Your Ultimate Gaming Hub</title>
+    <!-- Tailwind CSS CDN for a clean and modern design -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700;900&display=swap" rel="stylesheet">
+    
+    <!-- Custom styles to handle the dropdown behavior -->
+    <style>
+        /*
+        The 'group' and 'group-hover' classes from Tailwind are used here.
+        The 'relative' class on the parent container (.profile-container)
+        ensures the absolute positioning of the dropdown menu works correctly.
+        */
+        .profile-container:hover .profile-dropdown {
+            display: block;
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-white font-['Roboto']">
+
+    <header class="bg-gray-800 shadow-lg p-4">
+        <nav class="container mx-auto flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold tracking-wider text-blue-400">GAMEZZONE</a>
+            <ul class="flex-grow flex justify-center space-x-6">
+                <li><a href="games.html" class="hover:text-blue-400 transition-colors duration-200">Games</a></li>
+                <li><a href="hardware.html" class="hover:text-blue-400 transition-colors duration-200">Hardware</a></li>
+                <li><a href="services.html" class="hover:text-blue-400 transition-colors duration-200">Services</a></li>
+                <li><a href="community.html" class="hover:text-blue-400 transition-colors duration-200">Community</a></li>
+                <li><a href="deals.html" class="hover:text-blue-400 transition-colors duration-200">Deals</a></li>
+            </ul>
+            <div class="flex items-center space-x-4">
+                <div class="search-bar-container relat

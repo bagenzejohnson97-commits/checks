@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Games - Gamezzone</title>
+    <link rel="icon" type="image/png" href="gmz1.jpeg">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link href="../css/dealslink4.css" rel="stylesheet"> <link href="../css/yourgames.css" rel="stylesheet"> </head>
+<body>
+
+    <header class="main-header">
+        <nav class="main-nav">
+            <a href="index.html" class="logo">GAMEZZONE</a>
+            <ul class="nav-links">
+                <li><a href="games.html">Games</a></li>
+                <li><a href="hardware.html">Hardware</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="community.html">Community</a></li>
+                <li><a href="deals.html">Deals</a></li>
+                <li><a href="gamingnews.html">News</a></li>
+                <li><a href="Your Games.html">Your Games</a></li>
+            </ul>
+            <div class="nav-right">
+                <form action="search-results.html" method="GET" class="search-form">
+                    <div class="search-bar-container">
+                        <input type="text" placeholder="Search Gamezzone..." class="search-input" name="query" list="searchSuggestions">
+                        <datalist id="searchSuggestions">
+                            <option value="Cybernetic Dawn"></option>
+                            <option value="Galactic Odyssey"></option>
+                            <option value="Wasteland Racers"></option>
+                            <option value="Kingdoms of Ether"></option>
+                            <option value="Pro Gaming Headset"></option>
+                            <option value="Gaming PC"></option>
+                            <option value="Controller Bundle"></option>
+                            <option value="New Releases"></option>
+                            <option value="Action Games"></option>
+                            <option value="Adventure Games"></option>
+                        </datalist>
+                        <button type="submit" class="search-button">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                        </button>
+                    </div>
+                </form>
+                <a href="#" class="profile-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="your-games-hero">
+            <div class="hero-content">
+                <h1>Your Game Library</h1>
+                <p>Access all your owned and favorited games here.</p>
+                <div class="filter-sort-options">
+                    <select id="gameFilter">
+                        <option value="all">All Games</option>
+                        <option value="installed">Installed</option>
+                      <div class="game-card" data-status="installed" data-date-added="2024-03-15" data-last-played="2025-07-30T14:30:00"><option value="wishlist">Wishlist</option></div>
+                        <option value="recent">Recently Played</option>
+                    </select>
+                    <select id="gameSort">
+                        <option value="atoz">A-Z</option>
+                        <option value="ztoa">Z-A</option>
+                        <option value="dateadded">Date Added</option>
+                    </select>
+                    <button class="filter-button">Apply Filters</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="game-library">
+            <h2>Owned Games</h2>
+            <div class="game-grid your-games-grid">
+                <div class="game-card your-game-card">
+                    <img src="https://via.placeholder.com/300x400/1e2a4a/ffffff.png?text=Cybernetic+Dawn" alt="Cybernetic Dawn">
+                    <div class="game-card-info">
+                        <h3>Cybernetic Dawn</h3>
+                        <p>Action RPG</p>
+                        <div class="game-actions">
+                            <button class="play-button">Play Now</button>
+                            <button class="options-button">Options</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="game-card your-game-card">
+                    <img src="https://via.placeholder.com/300x400/2a4a1e/ffffff.png?text=Galactic+Odyssey" alt="Galactic Odyssey">
+                    <div class="game-card-info">
+                        <h3>Galactic Odyssey</h3>
+                        <p>Space Simulation</p>
+                        <div class="game-actions">
+                            <button class="play-button">Play Now</button>
+                            <button class="options-button">Options</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="game-card your-game-card">
+                    <img src="https://via.placeholder.com/300x400/4a1e2a/ffffff.png?text=Wasteland+Racers" alt="Wasteland Racers">
+                    <div class="game-card-info">
+                        <h3>Wasteland Racers</h3>
+                        <p>Racing</p>
+                        <div class="game-actions">
+                            <button class="play-button">Play Now</button>
+                            <button class="options-button">Options</button>
+                        </div>
+                    </div>
+                </div>
+                 <div class="game-card your-game-card">
+                    <img src="https://via.placeholder.com/300x400/1e4a4a/ffffff.png?text=Kingdoms+of+Ether" alt="Kingdoms of Ether">
+                    <div class="game-card-info">
+                        <h3>Kingdoms of Ether</h3>
+                        <p>Fantasy RPG</p>
+                        <div class="game-actions">
+                            <button class="play-button">Play Now</button>
+                            <button class="options-button">Options</button>
+                        </div>
+                    </div>
+                </div>
+                </div>
+        </section>
+
+        <section class="recently-played">
+            <h2>Recently Played</h2>
+            <div class="game-grid your-games-grid">
+                <div class="game-card your-game-card">
+                    <img src="https://via.placeholder.com/300x400/4a4a1e/ffffff.png?text=Project+Chimera" alt="Project Chimera">
+                    <div class="game-card-info">
+                        <h3>Project Chimera</h3>
+                        <p>Last Played: Today</p>
+                        <div class="game-actions">
+                            <button class="play-button">Continue</button>
+                        </div>
+                    </div>
+                </div>
+                </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-links">
+                <div class="link-column">
+                    <h4>Browse</h4>
+                    <a href="games.html">Games</a>
+                    <a href="hardware.html">Hardware</a>
+                    <a href="accessories.html">Accessories</a>
+                </div>
+                <div class="link-column">
+                    <h4>Resources</h4>
+                    <a href="support.html">Support</a>
+                    <a href="feedback.html">Feedback</a>
+                    <a href="community.html">Community</a>
+                </div>
+                <div class="link-column">
+                    <h4>About Us</h4>
+                    <a href="#">Careers</a>
+                    <a href="#">Privacy</a>
+                    <a href="#">Terms of Use</a>
+                </div>
+            </div>
+            <div class="footer-social">
+                <p>&copy; 2025 Gamezzone. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

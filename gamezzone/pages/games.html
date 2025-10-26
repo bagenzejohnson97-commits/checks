@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gamezzone - Browse All Games</title>
+    <link rel="icon" type="image/x-icon" href="../images/123.png">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="stylefeature.css">
+</head>
+<style>
+    
+</style>
+<body>
+
+    <header class="main-header">
+        <nav class="main-nav">
+            <a href="index.html" class="logo">GAMEZZONE</a>
+            <ul class="nav-links">
+                <li><a href="hardware.html">Hardware</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="community.html">Community</a></li>
+                <li><a href="deals.html">Deals</a></li>
+                <li><a href="gamingnews.html">News</a></li>
+                <li><a href="Your Games.html">Your Games</a></li>
+  <li><a href="#">All Games</a></li>
+            </ul>
+            <div class="nav-right">
+                <form action="search-results.html" method="GET" class="search-form">
+                    <div class="search-bar-container">
+                        <input type="text" placeholder="Search Gamezzone..." class="search-input" name="query" list="searchSuggestions">
+                        <datalist id="searchSuggestions">
+                            <option value="Cybernetic Dawn"></option>
+                            <option value="Galactic Odyssey"></option>
+                            <option value="Wasteland Racers"></option>
+                            <option value="Kingdoms of Ether"></option>
+                            <option value="Pro Gaming Headset"></option>
+                            <option value="Gaming PC"></option>
+                            <option value="Controller Bundle"></option>
+                            <option value="New Releases"></option>
+                            <option value="Action Games"></option>
+                            <option value="Adventure Games"></option>
+                        </datalist>
+                        <button type="submit" class="search-button">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                        </button>
+                    </div>
+            
+         
+
+     
+
+                <a href="#" class="profile-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <h1>Game Library</h1>
+        </section>
+
+        <section class="filter-bar">
+            <div class="filter-controls">
+                <button class="filter-btn active">All</button>
+                <button class="filter-btn">New Releases</button>
+                <button class="filter-btn">Most Played</button>
+                <button class="filter-btn">On Sale</button>
+                <select name="genre" id="genre-select">
+                    <option value="">All Genres</option>
+                    <option value="action">Action</option>
+                    <option value="rpg">RPG</option>
+                    <option value="strategy">Strategy</option>
+                    <option value="sports">Sports</option>
+                </select>
+            </div>
+        </section>
+
+        <section class="games-library">
+            <div class="game-grid">
+                <div class="game-card">
+                    <img src="https://via.placeholder.com/300x400/9400D3/fff.png?text=Void+Runner" alt="Void Runner">
+                    <h3>Void Runner</h3>
+                    <p>Included with Services</p>
+                </div>
+                <div class="game-card">
+                    <img src="https://via.placeholder.com/300x400/4682B4/fff.png?text=Oceanic+Empires" alt="Oceanic Empires">
+                    <h3>Oceanic Empires</h3>
+                    <p>$39.99</p>
+                </div>
+                <div class="game-card">
+                    <img src="https://via.placeholder.com/300x400/DAA520/000.png?text=Desert+Souls" alt="Desert Souls">
+                    <h3>Desert Souls</h3>
+                    <p>On Sale - $19.99</p>
+                </div>
+                <div class="game-card">
+                    <img src="https://via.placeholder.com/300x400/2E8B57/fff.png?text=Forest+Myth" alt="Forest Myth">
+                    <h3>Forest Myth</h3>
+                    <p>New Release</p>
+                </div>
+                <div class="game-card">
+                    <img src="https://via.placeholder.com/300x400/B22222/fff.png?text=Arena+Champions" alt="Arena Champions">
+                    <h3>Arena Champions</h3>
+                    <p>Free to Play</p>
+                </div>
+                <div class="game-card">
+                    <img src="https://via.placeholder.com/300x400/708090/fff.png?text=Steel+Titans" alt="Steel Titans">
+                    <h3>Steel Titans</h3>
+                    <p>$59.99</p>
+                </div>
+                <div class="game-card">
+                    <img src="https://via.placeholder.com/300x400/00FFFF/000.png?text=Cyber+Grid" alt="Cyber Grid">
+                    <h3>Cyber Grid</h3>
+                    <p>Included with Services</p>
+                </div>
+                <div class="game-card">
+                    <img src="https://via.placeholder.com/300x400/FF7F50/000.png?text=Sunstone+Quest" alt="Sunstone Quest">
+                    <h3>Sunstone Quest</h3>
+                    <p>$29.99</p>
+                </div>
+            </div>
+            
+            <div class="pagination">
+                <a href="#">&laquo;</a>
+                <a href="#" class="active">1</a>
+                <a href="#">2</a>
+                <a href="#">3</a>
+                <a href="#">&raquo;</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-links">
+                </div>
+            <div class="footer-social">
+                <p>&copy; 2025 Gamezzone. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

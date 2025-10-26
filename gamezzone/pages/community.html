@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gamezzone - Community Hub</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="main-header">
+        <nav class="main-nav">
+            <a href="index.html" class="logo">GAMEZZONE</a>
+            <ul class="nav-links">
+                <li><a href="games.html">Games</a></li>
+                <li><a href="hardware.html">Hardware</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="deals.html">Deals</a></li>
+                <li><a href="gamingnews.html">News</a></li>
+                <li><a href="Your Games.html">Your Games</a></li>
+            </ul>
+            <div class="nav-right">
+                <form action="search-results.html" method="GET" class="search-form">
+                    <div class="search-bar-container">
+                        <input type="text" placeholder="Search Gamezzone..." class="search-input" name="query" list="searchSuggestions">
+                        <datalist id="searchSuggestions">
+                            <option value="Cybernetic Dawn"></option>
+                            <option value="Galactic Odyssey"></option>
+                            <option value="Wasteland Racers"></option>
+                            <option value="Kingdoms of Ether"></option>
+                            <option value="Pro Gaming Headset"></option>
+                            <option value="Gaming PC"></option>
+                            <option value="Controller Bundle"></option>
+                            <option value="New Releases"></option>
+                            <option value="Action Games"></option>
+                            <option value="Adventure Games"></option>
+                        </datalist>
+                        <button type="submit" class="search-button">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                        </button>
+                    </div>
+                <a href="#" class="profile-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" style="background-image: url('https://via.placeholder.com/1500x500/007bff/ffffff?text=Join+Our+Gaming+Community'); height: 400px;">
+            <div class="hero-content">
+                <h1>Gamezzone Community Hub</h1>
+                <p>Connect with fellow gamers, share your passion, and stay updated!</p>
+                <a href="#" class="cta-button">Join Our Discord</a>
+            </div>
+        </section>
+
+        <section class="community-sections" style="padding: 60px 5%; background-color: #1a1a1a;">
+            <div style="max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px;">
+                <div class="community-card" style="background-color: #2a2a2a; padding: 25px; border-radius: 8px; text-align: center; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);">
+                    <h3 style="color: #007bff; margin-bottom: 15px;">Forums & Discussions</h3>
+                    <p style="color: #ccc; line-height: 1.6;">Dive into deep discussions about your favorite games, strategies, and industry news. Get help, share tips, and connect with players.</p>
+                    <a href="#" class="cta-button-secondary" style="margin-top: 20px; display: inline-block;">Visit Forums</a>
+                </div>
+                <div class="community-card" style="background-color: #2a2a2a; padding: 25px; border-radius: 8px; text-align: center; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);">
+                    <h3 style="color: #007bff; margin-bottom: 15px;">Events & Tournaments</h3>
+                    <p style="color: #ccc; line-height: 1.6;">Participate in official Gamezzone tournaments and community-hosted events. Win prizes, earn bragging rights, and meet new friends.</p>
+                    <a href="#" class="cta-button-secondary" style="margin-top: 20px; display: inline-block;">See Events Calendar</a>
+                </div>
+                <div class="community-card" style="background-color: #2a2a2a; padding: 25px; border-radius: 8px; text-align: center; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);">
+                    <h3 style="color: #007bff; margin-bottom: 15px;">Content Creation</h3>
+                    <p style="color: #ccc; line-height: 1.6;">Are you a streamer, YouTuber, or artist? Share your Gamezzone-related content and get featured on our social channels!</p>
+                    <a href="#" class="cta-button-secondary" style="margin-top: 20px; display: inline-block;">Submit Your Content</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-banner" style="background-color: #0056b3;">
+            <div class="cta-banner-content">
+                <h2>Join Our Discord Server!</h2>
+                <p>Real-time chat, voice channels, and exclusive community events await. It's the best way to connect instantly.</p>
+                <a href="#" class="cta-button-secondary" style="background-color: #28a745;">JOIN NOW</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-links">
+                <div class="link-column">
+                    <h4>Browse</h4>
+                    <a href="games.html">Games</a>
+                    <a href="hardware.html">Hardware</a>
+                    <a href="#">Accessories</a>
+                </div>
+                <div class="link-column">
+                    <h4>Resources</h4>
+                    <a href="#">Support</a>
+                    <a href="#">Feedback</a>
+                    <a href="community.html">Community</a>
+                </div>
+                <div class="link-column">
+                    <h4>About Us</h4>
+                    <a href="#">Careers</a>
+                    <a href="#">Privacy</a>
+                    <a href="#">Terms of Use</a>
+                </div>
+            </div>
+            <div class="footer-social">
+                <p>&copy; 2025 Gamezzone. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

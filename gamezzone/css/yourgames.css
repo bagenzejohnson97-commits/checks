@@ -1,0 +1,226 @@
+/* yourgames.css */
+
+/* General Body Styling for Spotify-like look */
+body {
+    background-color: #121212; /* Dark background, similar to Spotify */
+    color: #b3b3b3; /* Light grey text for contrast */
+    font-family: 'Roboto', sans-serif; /* Using Roboto as a common modern font */
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* Main content area padding */
+main {
+    padding: 20px;
+    max-width: 1400px; /* Max width to keep content centered on large screens */
+    margin: 0 auto;
+}
+
+/* Hero section for Your Games page */
+.your-games-hero {
+    background: linear-gradient(to right, #333, #121212); /* Subtle gradient for hero */
+    padding: 60px 40px;
+    text-align: center;
+    border-radius: 8px;
+    margin-bottom: 40px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3); /* Soft shadow */
+}
+
+.your-games-hero h1 {
+    font-size: 3em;
+    color: #1DB954; /* Spotify green for highlights */
+    margin-bottom: 10px;
+    text-shadow: 0 0 10px rgba(29, 185, 84, 0.5); /* Glowing effect */
+}
+
+.your-games-hero p {
+    font-size: 1.2em;
+    color: #ccc;
+    margin-bottom: 30px;
+}
+
+/* Filter and Sort Options */
+.filter-sort-options {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.filter-sort-options select,
+.filter-sort-options button {
+    padding: 10px 15px;
+    border-radius: 5px;
+    border: 1px solid #535353;
+    background-color: #282828;
+    color: #fff;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.filter-sort-options select:hover,
+.filter-sort-options button:hover {
+    background-color: #333;
+    border-color: #1DB954;
+}
+
+.filter-sort-options button.filter-button {
+    background-color: #1DB954;
+    border-color: #1DB954;
+    font-weight: bold;
+}
+
+.filter-sort-options button.filter-button:hover {
+    background-color: #1ed760; /* Slightly lighter green on hover */
+    border-color: #1ed760;
+}
+
+
+/* Game Library and Recently Played Sections */
+.game-library,
+.recently-played {
+    margin-bottom: 50px;
+}
+
+.game-library h2,
+.recently-played h2 {
+    font-size: 2.2em;
+    color: #fff;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+/* Game Grid for 'Your Games' (Spotify-like album/track cards) */
+.your-games-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); /* Responsive grid */
+    gap: 30px; /* Space between cards */
+    justify-content: center;
+}
+
+.your-game-card {
+    background-color: #181818; /* Darker background for cards */
+    border-radius: 8px;
+    overflow: hidden; /* Ensures image corners are rounded with card */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4); /* Deeper shadow for cards */
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+    text-align: center;
+    padding-bottom: 15px; /* Padding for content below image */
+}
+
+.your-game-card:hover {
+    transform: translateY(-5px); /* Lift effect on hover */
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.6); /* Enhanced shadow on hover */
+}
+
+.your-game-card img {
+    width: 100%;
+    height: 280px; /* Fixed height for consistent image size */
+    object-fit: cover; /* Cover the area, cropping if necessary */
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    transition: transform 0.3s ease;
+}
+
+.your-game-card:hover img {
+    transform: scale(1.05); /* Slight zoom on image hover */
+}
+
+.game-card-info {
+    padding: 15px;
+}
+
+.your-game-card h3 {
+    font-size: 1.4em;
+    color: #fff;
+    margin: 10px 0 5px 0;
+    white-space: nowrap; /* Prevent title from wrapping */
+    overflow: hidden; /* Hide overflow */
+    text-overflow: ellipsis; /* Add ellipsis for overflowed text */
+}
+
+.your-game-card p {
+    font-size: 0.9em;
+    color: #b3b3b3;
+    margin-bottom: 15px;
+}
+
+.game-actions {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.game-actions .play-button,
+.game-actions .options-button {
+    background-color: #1DB954; /* Spotify green */
+    color: #fff;
+    border: none;
+    border-radius: 25px; /* Pill-shaped buttons */
+    padding: 10px 20px;
+    font-size: 0.9em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.game-actions .options-button {
+    background-color: #333; /* Darker background for secondary button */
+    border: 1px solid #535353;
+}
+
+.game-actions .play-button:hover {
+    background-color: #1ed760; /* Lighter green on hover */
+    transform: translateY(-2px);
+}
+
+.game-actions .options-button:hover {
+    background-color: #535353; /* Lighter dark on hover */
+    transform: translateY(-2px);
+}
+
+/* Responsive adjustments for smaller screens */
+@media (max-width: 768px) {
+    .your-games-hero {
+        padding: 40px 20px;
+    }
+
+    .your-games-hero h1 {
+        font-size: 2.5em;
+    }
+
+    .filter-sort-options {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .game-grid.your-games-grid {
+        grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+        gap: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .your-games-hero h1 {
+        font-size: 2em;
+    }
+
+    .your-games-hero p {
+        font-size: 1em;
+    }
+
+    .game-grid.your-games-grid {
+        grid-template-columns: 1fr; /* Single column on very small screens */
+    }
+
+    .game-actions .play-button,
+    .game-actions .options-button {
+        padding: 8px 15px;
+        font-size: 0.8em;
+    }
+}

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gaming News - Gamezzone</title>
+    <link rel="icon" type="image/x-icon" href="../images/123.png">
+    <link rel="icon" type="image/png" href="gmz1-removebg-preview.png">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700;900&display=swap" rel="stylesheet">
+    <link href="../css/gamingnews.css" rel="stylesheet"> </head>
+<body>
+
+    <header class="main-header">
+        <nav class="main-nav">
+            <a href="index.html" class="logo">GAMEZZONE</a>
+            <ul class="nav-links">
+                <li><a href="games.html">Games</a></li>
+                <li><a href="hardware.html">Hardware</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="community.html">Community</a></li>
+                <li><a href="deals.html">Deals</a></li>
+                <li><a href="gamingnews.html" class="active">News</a></li> <li><a href="Your Games.html">Your Games</a></li>
+            </ul>
+            <div class="nav-right">
+                <form action="search-results.html" method="GET" class="search-form">
+                    <div class="search-bar-container">
+                        <input type="text" placeholder="Search Gamezzone..." class="search-input" name="query" list="searchSuggestions">
+                        <datalist id="searchSuggestions">
+                            <option value="Cybernetic Dawn"></option>
+                            <option value="Galactic Odyssey"></option>
+                            <option value="Wasteland Racers"></option>
+                            <option value="Kingdoms of Ether"></option>
+                            <option value="Pro Gaming Headset"></option>
+                            <option value="Gaming PC"></option>
+                            <option value="Controller Bundle"></option>
+                            <option value="New Releases"></option>
+                            <option value="Action Games"></option>
+                            <option value="Adventure Games"></option>
+                        </datalist>
+                        <button type="submit" class="search-button">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                        </button>
+                    </div>
+                </form>
+                <a href="#" class="profile-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="news-hero">
+            <div class="hero-content">
+                <h1>Latest Gaming News</h1>
+                <p>Stay updated with breaking news, game announcements, and industry insights.</p>
+                <div class="news-filters">
+ <button class="filter-button active" data-filter="allnews">All News</button>
+<button class="filter-button" data-filter="gamereleases">Game Releases</button>
+<button class="filter-button" data-filter="industrynews">Industry News</button>
+<button class="filter-button" data-filter="esports">Esports</button>
+<button class="filter-button" data-filter="reviews">Reviews</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="featured-news">
+            <h2 class="section-heading">Featured Stories</h2>
+            <div class="news-grid featured-grid">
+                <article class="news-card featured-card large-card">
+                    <img src="https://via.placeholder.com/800x450/1a1a1a/ffffff.png?text=Cybernetic+Dawn+Expansion" alt="Cybernetic Dawn Expansion Reveal">
+                    <div class="news-card-info">
+                        <h3>Cybernetic Dawn Announces Major Expansion: "Neon City Uprising"</h3>
+                        <p class="news-meta">By Alex Gamington | July 29, 2025</p>
+                        <p>Get ready for a massive new chapter in Cybernetic Dawn, bringing new zones, enemies, and a gripping storyline set in the neon-drenched districts of Neo-Kyoto. Expected Fall 2025.</p>
+                        <a href="news-article-1.html" class="read-more-button">Read More</a>
+                    </div>
+                </article>
+
+                <article class="news-card featured-card">
+                    <img src="https://via.placeholder.com/400x225/1a1a1a/ffffff.png?text=Next-Gen+Console" alt="Next-Gen Console Teaser">
+                    <div class="news-card-info">
+                        <h3>Leaked Images Hint at New Next-Gen Console Design</h3>
+                        <p class="news-meta">By Tech Reporter | July 28, 2025</p>
+                        <p>Whispers of a new console are growing louder as alleged design schematics surface online, promising revolutionary graphics and an immersive experience.</p>
+                        <a href="news-article-2.html" class="read-more-button">Read More</a>
+                    </div>
+                </article>
+
+                 <article class="news-card featured-card">
+                    <img src="https://via.placeholder.com/400x225/1a1a1a/ffffff.png?text=Esports+Championships" alt="Esports Championship Finals">
+                    <div class="news-card-info">
+                        <h3>Gamezzone Global Esports Championships Kick Off Next Week</h3>
+                        <p class="news-meta">By Esports Analyst | July 27, 2025</p>
+                        <p>The biggest names in competitive gaming are set to clash in the highly anticipated Gamezzone Global Esports Championships. Don't miss the action!</p>
+                        <a href="news-article-3.html" class="read-more-button">Read More</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="latest-news">
+            <h2 class="section-heading">Latest Articles</h2>
+            <div class="news-list">
+                <article class="news-list-item">
+                    <img src="https://via.placeholder.com/150x85/1a1a1a/ffffff.png?text=Indie+Game" alt="Indie Game Spotlight">
+                    <div class="news-item-content">
+                        <h4>Indie Spotlight: "Whispering Woods" Offers Hauntingly Beautiful Adventure</h4>
+                        <p class="news-meta">July 26, 2025 | Game Reviews</p>
+                        <p>A new indie title is making waves with its unique art style and emotional narrative.</p>
+                        <a href="news-article-4.html" class="read-more-small">Read More</a>
+                    </div>
+                </article>
+
+                <article class="news-list-item">
+                    <img src="https://via.placeholder.com/150x85/1a1a1a/ffffff.png?text=Patch+Notes" alt="Game Patch Notes">
+                    <div class="news-item-content">
+                        <h4>Major Patch 2.0 Released for "Void Conquerors": Full Details Here</h4>
+                        <p class="news-meta">July 25, 2025 | Game Updates</p>
+                        <p>Discover all the new features, bug fixes, and balance changes in the latest Void Conquerors update.</p>
+                        <a href="news-article-5.html" class="read-more-small">Read More</a>
+                    </div>
+                </article>
+
+                <article class="news-list-item">
+                    <img src="https://via.placeholder.com/150x85/1a1a1a/ffffff.png?text=VR+Tech" alt="VR Gaming Tech">
+                    <div class="news-item-content">
+                        <h4>VR Gaming Set to Revolutionize Experience with Haptic Feedback Suits</h4>
+                        <p class="news-meta">July 24, 2025 | Tech & Hardware</p>
+                        <p>Next-gen VR technology is closer than you think, promising unprecedented immersion.</p>
+                        <a href="news-article-6.html" class="read-more-small">Read More</a>
+                    </div>
+                </article>
+
+                </div>
+            <div class="view-all-news">
+                <a href="#" class="cta-button-secondary">View All News</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-links">
+                <div class="link-column">
+                    <h4>Browse</h4>
+                    <a href="games.html">Games</a>
+                    <a href="hardware.html">Hardware</a>
+                    <a href="accessories.html">Accessories</a>
+                </div>
+                <div class="link-column">
+                    <h4>Resources</h4>
+                    <a href="support.html">Support</a>
+                    <a href="feedback.html">Feedback</a>
+                    <a href="community.html">Community</a>
+                </div>
+                <div class="link-column">
+                    <h4>About Us</h4>
+                    <a href="#">Careers</a>
+                    <a href="#">Privacy</a>
+                    <a href="#">Terms of Use</a>
+                </div>
+            </div>
+            <div class="footer-social">
+                <p>&copy; 2025 Gamezzone. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

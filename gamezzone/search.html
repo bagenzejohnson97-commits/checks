@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gamezzone - Search Results</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="main-header">
+        <nav class="main-nav">
+            <a href="index.html" class="logo">GAMEZZONE</a>
+            <ul class="nav-links">
+                <li><a href="games.html">Games</a></li>
+                <li><a href="hardware.html">Hardware</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="community.html">Community</a></li>
+                <li><a href="deals.html">Deals</a></li>
+            </ul>
+            <div class="nav-right">
+                <form action="search-results.html" method="GET" class="search-form">
+                    <div class="search-bar-container">
+                        <input type="text" placeholder="Search Gamezzone..." class="search-input" name="query" list="searchSuggestions">
+                        <datalist id="searchSuggestions">
+                            <option value="Cybernetic Dawn"></option>
+                            <option value="Galactic Odyssey"></option>
+                            <option value="Wasteland Racers"></option>
+                            <option value="Kingdoms of Ether"></option>
+                            <option value="Pro Gaming Headset"></option>
+                            <option value="Gaming PC"></option>
+                            <option value="Controller Bundle"></option>
+                            <option value="New Releases"></option>
+                            <option value="Action Games"></option>
+                            <option value="Adventure Games"></option>
+                        </datalist>
+                        <button type="submit" class="search-button">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                        </button>
+                    </div>
+                </form>
+                <a href="#">All Games</a>
+                <a href="#" class="profile-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="search-results-hero" style="background-color: #2a2a2a; padding: 60px 5%; text-align: center;">
+            <div class="hero-content">
+                <h1 style="color: #fff; margin-bottom: 20px;">Search Results for: "<span id="searchQueryDisplay" style="color: #007bff;"></span>"</h1>
+                <p id="resultsCount" style="color: #ccc; font-size: 1.1em;">Displaying results...</p>
+            </div>
+        </section>
+
+        <section class="results-listing" style="padding: 40px 5%; background-color: #1a1a1a; min-height: 400px;">
+            <div id="searchResultsContainer" style="max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px;">
+                <div class="no-results-message" style="color: #ccc; text-align: center; grid-column: 1 / -1; display: none;">
+                    <p>No results found for your search. Try a different keyword!</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-links">
+                <div class="link-column">
+                    <h4>Browse</h4>
+                    <a href="games.html">Games</a>
+                    <a href="hardware.html">Hardware</a>
+                    <a href="#">Accessories</a>
+                </div>
+                <div class="link-column">
+                    <h4>Resources</h4>
+                    <a href="#">Support</a>
+                    <a href="#">Feedback</a>
+                    <a href="community.html">Community</a>
+                </div>
+                <div class="link-column">
+                    <h4>About Us</h4>
+                    <a href="#">Careers</a>
+                    <a href="#">Privacy</a>
+                    <a href="#">Terms of Use</a>
+                </div>
+            </div>
+            <div class="footer-social">
+                <p>&copy; 2025 Gamezzone. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // JavaScript for search-results.html
+        document.addEventListener('DOMContentLoaded', () => {
+            const urlParams = new URLSearchParams(window.location.search);
+            const searchQuery = urlParams.get('query');
+            const searchQueryDisplay = document.getElementById('searchQueryDisplay');
+            const resultsCount = document.getElementById('resultsCount');
+            const searchResultsContainer = document.getElementById('searchResultsContainer');
+            const noResultsMessage = searchResultsContainer.querySelector('.no-results-message');
+
+            if (searchQuery) {
+                searchQueryDisplay.textContent = searchQuery;
+                // In a real application, you would fetch results from a server here
+                // For this example, we'll simulate some results or lack thereof
+                const dummyResults = [
+                    { name: "Cybernetic Dawn", type: "Game", image: "https://via.placeholder.com/280x180/09f/fff.png?text=Cybernetic+Dawn" },
+                    { name: "Pro Gaming Headset", type: "Hardware", image: "https://via.placeholder.com/280x180/f60/fff.png?text=Gaming+Headset" },
+                    { name: "Wasteland Racers", type: "Game", image: "https://via.placeholder.com/280x180/000/fff.png?text=Wasteland+Racers" },
+                    { name: "Gaming PC Build Service", type: "Service", image: "https://via.placeholder.com/280x180/c0c/fff.png?text=PC+Build" },
+                    { name: "Galactic Odyssey", type: "Game", image: "https://via.placeholder.com/280x180/a0f/fff.png?text=Galactic+Odyssey" }
+                ];
+
+                const filteredResults = dummyResults.filter(item =>
+                    item.name.toLowerCase().includes(searchQuery.toLowerCase()) ||
+                    item.type.toLowerCase().includes(searchQuery.toLowerCase())
+                );
+
+                if (filteredResults.length > 0) {
+                    resultsCount.textContent = `Found ${filteredResults.length} results.`;
+                    filteredResults.forEach(result => {
+                        const resultCard = document.createElement('div');
+                        resultCard.className = 'game-card'; // Reuse game-card styling
+                        resultCard.style.backgroundColor = '#2a2a2a'; // Ensure consistency
+                        resultCard.style.padding = '15px';
+                        resultCard.style.borderRadius = '8px';
+                        resultCard.style.textAlign = 'center';
+                        resultCard.style.boxShadow = '0 4px 8px rgba(0,0,0,0.2)';
+
+                        resultCard.innerHTML = `
+                            <img src="${result.image}" alt="${result.name}" style="max-width: 100%; height: auto; border-radius: 4px; margin-bottom: 10px;">
+                            <h3 style="color: #fff; margin-bottom: 5px;">${result.name}</h3>
+                            <p style="color: #ccc; font-size: 0.9em;">${result.type}</p>
+                            <a href="#" class="cta-button-secondary" style="margin-top: 15px; display: inline-block; padding: 8px 15px; font-size: 0.9em;">View Details</a>
+                        `;
+                        searchResultsContainer.appendChild(resultCard);
+                    });
+                } else {
+                    resultsCount.textContent = `No results found for "${searchQuery}".`;
+                    noResultsMessage.style.display = 'block'; // Show "No results" message
+                }
+            } else {
+                searchQueryDisplay.textContent = "No search query entered.";
+                resultsCount.textContent = "";
+                noResultsMessage.style.display = 'block';
+            }
+        });
+    </script>
+</body>
+</html>

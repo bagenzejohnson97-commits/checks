@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gamezzone - Search Results</title>
+    <link rel="icon" type="image/x-icon" href="../images/123.png">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../gamezzone/css/style.css">
+    <link rel="stylesheet" href="../gamezzone/css/css for search.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <nav class="main-nav">
+            <a href="index.html" class="logo">GAMEZZONE</a>
+            <ul class="nav-links">
+                <li><a href="games.html">Games</a></li>
+                <li><a href="hardware.html">Hardware</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="deals.html">Deals</a></li>
+                <li><a href="gamingnews.html">News</a></li>
+                <li><a href="Your Games.html">Your Games</a></li>
+                <li><a href="community.html">Community</a></li>
+                <li><a href="accessories.html">Accessories</a></li>
+            </ul>
+            <div class="nav-right">
+                <form action="search-results.html" method="GET" class="search-form">
+                    <div class="search-bar-container">
+                        <input type="text" placeholder="Search Gamezzone..." class="search-input">
+                        <button type="submit" class="search-button" aria-label="Search">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-search"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                        </button>
+                    </div>
+                </form>
+                <a href="profile.html" class="profile-icon" aria-label="User Profile">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-user"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="search-results-hero content-grid">
+            <h1 id="searchResultsTitle">Search Results for "<span id="searchTermDisplay"></span>"</h1>
+            <p id="resultsCount">Displaying <span id="currentResultsCount">0</span> of <span id="totalResultsCount">0</span> results.</p>
+
+            <div class="filter-sort-bar">
+                <div class="filter-group">
+                    <label for="searchCategoryFilter">Category:</label>
+                    <select id="searchCategoryFilter">
+                        <option value="all">All Categories</option>
+                        <option value="games">Games</option>
+                        <option value="hardware">Hardware</option>
+                        <option value="accessories">Accessories</option>
+                        <option value="news">News</option>
+                        <option value="services">Services</option>
+                    </select>
+                </div>
+                <div class="sort-group">
+                    <label for="searchSortBy">Sort By:</label>
+                    <select id="searchSortBy">
+                        <option value="relevance">Relevance</option>
+                        <option value="atoz">Name: A-Z</option>
+                        <option value="ztoa">Name: Z-A</option>
+                    </select>
+                </div>
+                <button class="filter-button" id="applySearchResultsFilter">Apply Filters</button>
+            </div>
+        </section>
+
+        <section class="search-results-list content-grid">
+            <div id="resultsContainer" class="results-grid">
+                </div>
+            <div id="noResultsMessage" style="display: none; text-align: center; padding: 50px; font-size: 1.2em; color: var(--text-muted-color);">
+                No results found for your search. Please try a different query.
+            </div>
+            <div class="pagination">
+                <a href="#">&laquo;</a>
+                <a href="#" class="active">1</a>
+                <a href="#">2</a>
+                <a href="#">3</a>
+                <a href="#">&raquo;</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-links">
+                <div class="link-column">
+                    <h4>Browse</h4>
+                    <a href="games.html">Games</a>
+                    <a href="hardware.html">Hardware</a>
+                    <a href="accessories.html">Accessories</a>
+                </div>
+                <div class="link-column">
+                    <h4>Resources</h4>
+                    <a href="support.html">Support</a>
+                    <a href="feedback.html">Feedback</a>
+                    <a href="community.html">Community</a>
+                </div>
+                <div class="link-column">
+                    <h4>About Us</h4>
+                    <a href="#">Careers</a>
+                    <a href="#">Privacy</a>
+                    <a href="#">Terms of Use</a>
+                </div>
+            </div>
+            <div class="footer-social">
+                <p>&copy; 2025 Gamezzone. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Optional: If you want specific JS for this page that doesn't belong in global script.js
+        // For example, if you fetch results from an API instead of static data
+    </script>
+</body>
+</html>

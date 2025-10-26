@@ -1,0 +1,292 @@
+/* gamingnews.css */
+
+/* News Hero Section */
+.news-hero {
+    background: linear-gradient(to bottom, #1DB95430, #121212); /* Subtle gradient from a muted green to dark */
+    padding: 60px 40px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.news-hero .hero-content {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.news-hero h1 {
+    font-size: 3.5em;
+    color: var(--text-color);
+    margin-bottom: 15px;
+    font-weight: 900;
+}
+
+.news-hero p {
+    font-size: 1.2em;
+    color: var(--text-muted-color);
+    margin-bottom: 30px;
+}
+
+/* News Filters */
+.news-filters {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.news-filters .filter-button {
+    background-color: var(--surface-color);
+    color: var(--text-muted-color);
+    border: 1px solid #333;
+    padding: 10px 20px;
+    border-radius: 20px; /* Pill shape */
+    font-size: 0.95em;
+    cursor: pointer;
+    transition: background-color var(--transition-speed) ease, color var(--transition-speed) ease, border-color var(--transition-speed) ease;
+}
+
+.news-filters .filter-button:hover {
+    background-color: #333;
+    color: var(--text-color);
+    border-color: #555;
+}
+
+.news-filters .filter-button.active {
+    background-color: var(--primary-color);
+    color: #121212; /* Dark text for active button */
+    border-color: var(--primary-color);
+    font-weight: bold;
+}
+
+/* Featured News Section */
+.featured-news {
+    padding: 0 5%;
+    max-width: 1400px;
+    margin: 0 auto 50px auto;
+}
+
+.news-grid.featured-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr; /* Large card on left, two smaller on right */
+    grid-template-rows: auto auto; /* Two rows for the right column */
+    gap: 30px;
+}
+
+.news-card.featured-card {
+    background-color: var(--surface-color);
+    border-radius: var(--border-radius-card);
+    overflow: hidden;
+    box-shadow: var(--shadow-light);
+    transition: transform var(--transition-speed) ease, box-shadow var(--transition-speed) ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.news-card.featured-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-deep);
+}
+
+.news-card.featured-card img {
+    width: 100%;
+    height: 250px; /* Standard height for featured images */
+    object-fit: cover;
+}
+
+.news-card.featured-card.large-card {
+    grid-column: 1 / 2; /* Spans the first column */
+    grid-row: 1 / 3; /* Spans both rows */
+}
+
+.news-card.featured-card.large-card img {
+    height: 450px; /* Taller image for the large card */
+}
+
+.news-card-info {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1; /* Allows info section to grow */
+}
+
+.news-card-info h3 {
+    font-size: 1.8em;
+    color: var(--text-color);
+    margin-bottom: 10px;
+    line-height: 1.3;
+}
+
+.news-card-info p {
+    font-size: 1em;
+    color: var(--text-muted-color);
+    margin-bottom: 15px;
+    flex-grow: 1; /* Allows paragraph to take available space */
+}
+
+.news-card-info .news-meta {
+    font-size: 0.85em;
+    color: #888;
+    margin-bottom: 10px;
+}
+
+.read-more-button {
+    background-color: var(--primary-color);
+    color: #121212;
+    padding: 10px 20px;
+    border-radius: 4px;
+    font-weight: bold;
+    text-align: center;
+    margin-top: auto; /* Pushes button to the bottom */
+    transition: background-color var(--transition-speed) ease;
+}
+
+.read-more-button:hover {
+    background-color: #1ed760;
+}
+
+/* Latest News Section (List Style) */
+.latest-news {
+    padding: 0 5%;
+    max-width: 1400px;
+    margin: 0 auto 50px auto;
+}
+
+.news-list {
+    display: grid;
+    grid-template-columns: 1fr; /* Single column for list items */
+    gap: 20px;
+}
+
+.news-list-item {
+    background-color: var(--surface-color);
+    border-radius: var(--border-radius-card);
+    box-shadow: var(--shadow-light);
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    transition: transform var(--transition-speed) ease, box-shadow var(--transition-speed) ease;
+}
+
+.news-list-item:hover {
+    transform: translateX(5px); /* Slide effect on hover */
+    box-shadow: var(--shadow-deep);
+}
+
+.news-list-item img {
+    width: 120px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 4px;
+    margin-right: 20px;
+    flex-shrink: 0; /* Prevent image from shrinking */
+}
+
+.news-item-content {
+    flex-grow: 1;
+}
+
+.news-item-content h4 {
+    font-size: 1.2em;
+    color: var(--text-color);
+    margin-bottom: 5px;
+    line-height: 1.3;
+}
+
+.news-item-content .news-meta {
+    font-size: 0.8em;
+    color: #888;
+    margin-bottom: 10px;
+}
+
+.news-item-content p {
+    font-size: 0.9em;
+    color: var(--text-muted-color);
+    margin-bottom: 10px;
+}
+
+.read-more-small {
+    color: var(--primary-color);
+    font-size: 0.9em;
+    font-weight: bold;
+    transition: color var(--transition-speed) ease;
+}
+
+.read-more-small:hover {
+    color: #1ed760;
+    text-decoration: underline;
+}
+
+.view-all-news {
+    text-align: center;
+    margin-top: 40px;
+}
+
+/* Responsive Adjustments for News Page */
+@media (max-width: 992px) {
+    .news-grid.featured-grid {
+        grid-template-columns: 1fr; /* Stack featured articles on smaller screens */
+        grid-template-rows: auto;
+    }
+
+    .news-card.featured-card.large-card {
+        grid-column: auto;
+        grid-row: auto;
+    }
+
+    .news-card.featured-card.large-card img {
+        height: 300px; /* Adjust height for stacked cards */
+    }
+}
+
+@media (max-width: 768px) {
+    .news-hero h1 {
+        font-size: 2.8em;
+    }
+
+    .news-hero p {
+        font-size: 1em;
+    }
+
+    .news-card.featured-card img {
+        height: 200px; /* Further adjust image height */
+    }
+
+    .news-card-info h3 {
+        font-size: 1.5em;
+    }
+
+    .news-list-item {
+        flex-direction: column; /* Stack image and content in list items */
+        text-align: center;
+    }
+
+    .news-list-item img {
+        margin-right: 0;
+        margin-bottom: 15px;
+        width: 100%;
+        height: 150px;
+    }
+
+    .news-item-content {
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .news-hero h1 {
+        font-size: 2.2em;
+    }
+
+    .news-filters {
+        flex-direction: column;
+    }
+
+    .news-filters .filter-button {
+        width: 100%; /* Full width filter buttons */
+    }
+
+    .news-card.featured-card img {
+        height: 180px;
+    }
+}

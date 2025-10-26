@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gamezzone - Latest Deals & Offers</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="css/dealslink4.css" rel="stylesheet">
+</head>
+<style>
+/* --- Global Styles & Variables --- */
+:root {
+    --primary-color: #10d810; /* A vibrant green */
+    --background-color: #121212;
+    --surface-color: #1e1e1e;
+    --text-color: #ffffff;
+    --text-muted-color: #aaaaaa;
+    --header-height: 70px;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+a {
+    color: var(--text-color);
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+}
+
+/* --- Header & Navigation --- */
+.main-header {
+    background-color: rgba(30, 30, 30, 0.8);
+    backdrop-filter: blur(10px);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    height: var(--header-height);
+    width: 100%;
+}
+
+.main-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 2rem;
+    height: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 900;
+    color: var(--primary-color);
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.nav-links a {
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: var(--primary-color);
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.nav-right svg {
+    width: 24px;
+    height: 24px;
+    stroke: var(--text-muted-color);
+    transition: stroke 0.3s ease;
+}
+
+.nav-right a:hover svg {
+    stroke: var(--text-color);
+}
+
+
+/* --- Hero Section --- */
+.hero {
+    height: 70vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://via.placeholder.com/1920x1080/333/fff.png?text=Hero+Background') no-repeat center center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 0 5%;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.hero-content h1 {
+    font-size: 3.5rem;
+    font-weight: 900;
+    margin-bottom: 1rem;
+    line-height: 1.2;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+.cta-button {
+    background-color: var(--primary-color);
+    color: #000;
+    padding: 1rem 2rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    border-radius: 4px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.cta-button:hover {
+    background-color: #fff;
+    transform: translateY(-3px);
+}
+
+/* --- Featured Games Section --- */
+.featured-games {
+    padding: 4rem 5%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.featured-games h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.game-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+}
+
+.game-card {
+    background-color: var(--surface-color);
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.game-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+}
+
+.game-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.game-card h3 {
+    padding: 1rem 1rem 0.5rem 1rem;
+    font-size: 1.2rem;
+}
+
+.game-card p {
+    padding: 0 1rem 1rem 1rem;
+    color: var(--primary-color);
+    font-weight: 700;
+}
+
+/* --- CTA Banner --- */
+.cta-banner {
+    background-color: var(--surface-color);
+    text-align: center;
+    padding: 4rem 2rem;
+}
+
+.cta-banner-content h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.cta-banner-content p {
+    margin-bottom: 2rem;
+    font-size: 1.1rem;
+    color: var(--text-muted-color);
+}
+
+.cta-button-secondary {
+    background-color: transparent;
+    border: 2px solid var(--primary-color);
+    color: var(--primary-color);
+    padding: 1rem 2rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    border-radius: 4px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.cta-button-secondary:hover {
+    background-color: var(--primary-color);
+    color: #000;
+}
+
+/* --- Footer --- */
+footer {
+    background-color: #000;
+    padding: 3rem 5%;
+    margin-top: 2rem;
+}
+
+.footer-content {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.link-column h4 {
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+    color: var(--text-muted-color);
+}
+
+.link-column a {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: var(--text-color);
+    transition: color 0.3s;
+}
+
+.link-column a:hover {
+    color: var(--primary-color);
+}
+
+.footer-social {
+    text-align: center;
+    color: var(--text-muted-color);
+    border-top: 1px solid var(--surface-color);
+    padding-top: 2rem;
+}
+/* --- Additional Styles for Hardware Page --- */
+
+/* Style for the active nav link */
+.nav-links a.active {
+    color: var(--primary-color);
+    border-bottom: 2px solid var(--primary-color);
+    padding-bottom: 4px;
+}
+
+/* Hardware-specific Hero */
+.hardware-hero {
+    height: 60vh;
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://via.placeholder.com/1920x1080/555/fff.png?text=Hardware+BG') no-repeat center center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center; /* Center the content */
+    text-align: center;
+    padding: 0 5%;
+}
+
+/* Product Showcase Sections (for consoles, controllers, etc.) */
+.product-showcase {
+    padding: 4rem 5%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.product-showcase h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.showcase-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 2rem;
+}
+
+.showcase-grid-small {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+}
+
+.product-card {
+    background-color: var(--surface-color);
+    border-radius: 8px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+.product-card.large {
+    text-align: left;
+}
+
+.product-card img {
+    width: 100%;
+    height: auto;
+    background-color: #000;
+}
+
+.product-card .product-info {
+    padding: 1.5rem;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.product-card.large .product-info {
+    padding: 2rem;
+}
+
+.product-card h3 {
+    font-size: 1.8rem;
+    margin-bottom: 0.5rem;
+}
+
+.product-card p {
+    color: var(--text-muted-color);
+    margin-bottom: 1.5rem;
+    flex-grow: 1; /* Pushes button to the bottom */
+}
+
+.cta-button-tertiary {
+    background-color: var(--primary-color);
+    color: #000;
+    padding: 0.8rem 1.5rem;
+    font-weight: 700;
+    border-radius: 4px;
+    text-transform: uppercase;
+    transition: background-color 0.3s ease;
+    align-self: center; /* Center button in the card */
+}
+
+.cta-button-tertiary:hover {
+    background-color: #fff;
+}
+
+.product-card.large .cta-button-secondary {
+    align-self: flex-start; /* Align button to the left */
+}
+/* --- Additional Styles for Games Page --- */
+
+/* Simple header for pages like Games, etc. */
+.page-header {
+    padding: 3rem 5%;
+    background-color: var(--surface-color);
+    text-align: center;
+}
+
+.page-header h1 {
+    font-size: 3rem;
+    font-weight: 900;
+    color: var(--primary-color);
+}
+
+/* Filter Bar Styles */
+.filter-bar {
+    background-color: #2a2a2a;
+    padding: 1rem 5%;
+}
+
+.filter-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.filter-btn {
+    background: transparent;
+    border: 1px solid var(--text-muted-color);
+    color: var(--text-muted-color);
+    padding: 0.5rem 1.5rem;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: 700;
+    transition: all 0.3s ease;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background-color: var(--primary-color);
+    color: #000;
+    border-color: var(--primary-color);
+}
+
+#genre-select {
+    background-color: var(--surface-color);
+    color: var(--text-color);
+    border: 1px solid var(--text-muted-color);
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+/* Games Library Container */
+.games-library {
+    padding: 4rem 5%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* Pagination Styles */
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 3rem;
+    gap: 0.5rem;
+}
+
+.pagination a {
+    color: var(--text-muted-color);
+    padding: 0.8rem 1rem;
+    border: 1px solid var(--surface-color);
+    transition: all 0.3s ease;
+}
+
+.pagination a:hover,
+.pagination a.active {
+    background-color: var(--primary-color);
+    color: #000;
+    border-color: var(--primary-color);
+}
+/* --- Additional Styles for Services Page --- */
+
+/* Services Hero */
+.services-hero {
+    min-height: 60vh;
+    background: linear-gradient(rgba(16, 216, 16, 0.2), rgba(0,0,0,0.9)), url('https://via.placeholder.com/1920x1080/111/fff.png?text=Gamezzone+Services') no-repeat top center/cover;
+    display: flex;
+    align-items: flex-end; /* Align content to the bottom */
+    justify-content: center;
+    text-align: center;
+    padding: 4rem 5%;
+}
+
+.services-hero .hero-content {
+    max-width: 800px;
+}
+
+/* Pricing Section */
+.pricing-section {
+    padding: 4rem 5%;
+    background-color: var(--background-color);
+}
+
+.pricing-section h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 3rem;
+    text-align: center;
+}
+
+.pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.pricing-tier {
+    background-color: var(--surface-color);
+    border: 2px solid var(--surface-color);
+    padding: 2rem;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+    position: relative;
+}
+
+.pricing-tier:hover {
+    transform: translateY(-10px);
+}
+
+.pricing-tier.recommended {
+    border-color: var(--primary-color);
+}
+
+.tier-badge {
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: var(--primary-color);
+    color: #000;
+    padding: 0.3rem 1rem;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+.tier-header h3 {
+    font-size: 1.8rem;
+    font-weight: 700;
+}
+
+.tier-header p {
+    color: var(--text-muted-color);
+    margin-bottom: 1.5rem;
+}
+
+.tier-price {
+    font-size: 2.5rem;
+    font-weight: 900;
+    margin-bottom: 1.5rem;
+    color: var(--primary-color);
+}
+
+.tier-price span {
+    font-size: 1rem;
+    font-weight: 400;
+    color: var(--text-muted-color);
+}
+
+.tier-features {
+    list-style: none;
+    margin-bottom: 2rem;
+    flex-grow: 1; /* Pushes button down */
+    text-align: left;
+}
+
+.tier-features li {
+    margin-bottom: 0.8rem;
+}
+
+/* FAQ Section */
+.faq-section {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 4rem 5%;
+}
+
+.faq-section h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+}
+
+.faq-item {
+    background-color: var(--surface-color);
+    padding: 1.5rem;
+    border-radius: 5px;
+    margin-bottom: 1rem;
+}
+
+.faq-item h4 {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+}
+
+.faq-item p {
+    color: var(--text-muted-color);
+    line-height: 1.7;
+}
+/* --- Search Bar Styling --- */
+.search-bar-container {
+    display: flex; /* Aligns input and button horizontally */
+    align-items: center; /* Vertically centers items */
+    background-color: #333; /* Darker background for the search bar */
+    border-radius: 20px; /* Rounded corners for the container */
+    overflow: hidden; /* Ensures content stays within rounded corners */
+    margin-right: 15px; /* Spacing between search bar and next nav item */
+    border: 1px solid #555; /* Subtle border */
+}
+
+.search-input {
+    border: none; /* Remove default input border */
+    background-color: transparent; /* Transparent background */
+    padding: 8px 15px; /* Padding inside the input field */
+    color: #fff; /* White text color */
+    font-size: 0.9em;
+    outline: none; /* Remove outline on focus */
+    width: 180px; /* Adjust width as needed */
+}
+
+.search-input::placeholder {
+    color: #bbb; /* Placeholder text color */
+}
+
+.search-button {
+    background-color: #007bff; /* Button background color (blue from your theme) */
+    border: none; /* Remove button border */
+    padding: 8px 12px; /* Padding inside the button */
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.3s ease;
+}
+
+.search-button:hover {
+    background-color: #0056b3; /* Darker blue on hover */
+}
+
+.search-button svg {
+    color: #fff; /* Icon color */
+}
+
+/* Adjustments for existing nav-right to accommodate new search bar */
+.main-nav .nav-right {
+    display: flex;
+    align-items: center; /* Ensures all items are vertically aligned */
+    gap: 20px; /* Space between the search bar, 'All Games', and profile icon */
+}
+
+/* You might want to remove or adjust the original .search-icon if it was just for display */
+.main-nav .search-icon {
+    display: none; /* Hide the old placeholder icon */
+}
+
+/* Ensure the profile icon aligns correctly */
+.main-nav .profile-icon {
+    /* Add any specific styling if needed, e.g., margin-left: 10px; */
+}
+
+/* --- Responsive Adjustments (Optional but Recommended) --- */
+@media (max-width: 900px) {
+    .main-nav .nav-right {
+        gap: 10px; /* Reduce gap on smaller screens */
+    }
+
+    .search-input {
+        width: 120px; /* Make search input narrower on smaller screens */
+    }
+}
+
+@media (max-width: 768px) {
+    .search-bar-container {
+        /* You might want to collapse the search bar into an icon here
+           and make it expand on click for very small screens.
+           For now, it will just get smaller. */
+        margin-right: 5px;
+    }
+    .search-input {
+        width: 80px; /* Even narrower on tablets */
+        padding: 6px 10px;
+    }
+    .search-button {
+        padding: 6px 10px;
+    }
+}
+</style>
+<body>
+
+    <header class="main-header">
+        <nav class="main-nav">
+            <a href="index.html" class="logo">GAMEZZONE</a>
+            <ul class="nav-links">
+                <li><a href="games.html">Games</a></li>
+                <li><a href="hardware.html">Hardware</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="community.html">Community</a></li>
+                <li><a href="gamingnews.html">News</a></li>
+                <li><a href="Your Games.html">Your Games</a></li>
+            </ul>
+            <div class="nav-right">
+                <form action="search-results.html" method="GET" class="search-form">
+                    <div class="search-bar-container">
+                        <input type="text" placeholder="Search Gamezzone..." class="search-input" name="query" list="searchSuggestions">
+                        <datalist id="searchSuggestions">
+                            <option value="Cybernetic Dawn"></option>
+                            <option value="Galactic Odyssey"></option>
+                            <option value="Wasteland Racers"></option>
+                            <option value="Kingdoms of Ether"></option>
+                            <option value="Pro Gaming Headset"></option>
+                            <option value="Gaming PC"></option>
+                            <option value="Controller Bundle"></option>
+                            <option value="New Releases"></option>
+                            <option value="Action Games"></option>
+                            <option value="Adventure Games"></option>
+                        </datalist>
+                        <button type="submit" class="search-button">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                        </button>
+                    </div>
+                <a href="#" class="profile-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" style="background-image: url('https://via.placeholder.com/1500x500/ff6600/ffffff?text=Exclusive+Gamezzone+Deals'); height: 400px;">
+            <div class="hero-content">
+                <h1>Unlock Amazing Deals!</h1>
+                <p>Don't miss out on limited-time offers on games, hardware, and services.</p>
+                <a href="#current-deals" class="cta-button">See All Deals</a>
+            </div>
+        </section>
+
+        <section id="current-deals" class="deals-grid-section" style="padding: 60px 5%; background-color: #1a1a1a;">
+            <h2 style="text-align: center; margin-bottom: 40px; color: #fff;">Current Hot Deals</h2>
+            <div class="deal-grid" style="max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px;">
+                <div class="deal-card" style="background-color: #2a2a2a; padding: 25px; border-radius: 8px; text-align: center; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); position: relative;">
+                    <img src="https://via.placeholder.com/250x150/09f/fff.png?text=Game+Title+A" alt="Game Title A" style="max-width: 100%; height: auto; border-radius: 4px; margin-bottom: 15px;">
+                    <h3 style="color: #fff; margin-bottom: 10px;">Cybernetic Dawn - 30% Off!</h3>
+                    <p style="color: #ccc; text-decoration: line-through; margin-bottom: 5px;">$59.99</p>
+                    <p style="color: #28a745; font-size: 1.8em; font-weight: bold;">$41.99</p>
+                    <p style="color: #ffc107; font-size: 0.9em; margin-top: 10px;">Limited Time Offer - Ends 7/31!</p>
+                    <a href="#" class="cta-button" style="margin-top: 20px; display: inline-block;">Buy Now</a>
+                </div>
+
+                <div class="deal-card" style="background-color: #2a2a2a; padding: 25px; border-radius: 8px; text-align: center; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); position: relative;">
+                    <span style="position: absolute; top: 15px; left: 15px; background-color: #dc3545; color: #fff; padding: 5px 10px; border-radius: 5px; font-weight: bold; font-size: 0.8em;">HOT!</span>
+                    <img src="https://via.placeholder.com/250x150/f60/fff.png?text=Gaming+Headset" alt="Gaming Headset" style="max-width: 100%; height: auto; border-radius: 4px; margin-bottom: 15px;">
+                    <h3 style="color: #fff; margin-bottom: 10px;">Pro Gaming Headset - Save $50</h3>
+                    <p style="color: #ccc; text-decoration: line-through; margin-bottom: 5px;">$149.99</p>
+                    <p style="color: #28a745; font-size: 1.8em; font-weight: bold;">$99.99</p>
+                    <p style="color: #ffc107; font-size: 0.9em; margin-top: 10px;">While Supplies Last!</p>
+                    <a href="#" class="cta-button" style="margin-top: 20px; display: inline-block;">Shop Now</a>
+                </div>
+
+                <div class="deal-card" style="background-color: #2a2a2a; padding: 25px; border-radius: 8px; text-align: center; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); position: relative;">
+                    <img src="https://via.placeholder.com/250x150/000/fff.png?text=Controller+Bundle" alt="Controller Bundle" style="max-width: 100%; height: auto; border-radius: 4px; margin-bottom: 15px;">
+                    <h3 style="color: #fff; margin-bottom: 10px;">Controller & Game Bundle - 25% Off</h3>
+                    <p style="color: #ccc; text-decoration: line-through; margin-bottom: 5px;">$89.99</p>
+                    <p style="color: #28a745; font-size: 1.8em; font-weight: bold;">$67.49</p>
+                    <p style="color: #ffc107; font-size: 0.9em; margin-top: 10px;">Includes a free digital game!</p>
+                    <a href="#" class="cta-button" style="margin-top: 20px; display: inline-block;">View Bundle</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-banner" style="background-color: #007bff;">
+            <div class="cta-banner-content">
+                <h2>Never Miss a Deal!</h2>
+                <p>Sign up for our newsletter to get exclusive deals and promotions delivered straight to your inbox.</p>
+                <form action="#" method="POST" style="display: flex; justify-content: center; gap: 10px; margin-top: 20px;">
+                    <input type="email" placeholder="Your Email Address" style="padding: 12px 15px; border-radius: 5px; border: none; width: 300px; max-width: 70%; background-color: #fff; color: #333;" required>
+                    <button type="submit" class="cta-button-secondary" style="background-color: #ffc107; color: #333;">Subscribe</button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-links">
+                <div class="link-column">
+                    <h4>Browse</h4>
+                    <a href="games.html">Games</a>
+                    <a href="hardware.html">Hardware</a>
+                    <a href="#">Accessories</a>
+                </div>
+                <div class="link-column">
+                    <h4>Resources</h4>
+                    <a href="#">Support</a>
+                    <a href="#">Feedback</a>
+                    <a href="community.html">Community</a>
+                </div>
+                <div class="link-column">
+                    <h4>About Us</h4>
+                    <a href="#">Careers</a>
+                    <a href="#">Privacy</a>
+                    <a href="#">Terms of Use</a>
+                </div>
+            </div>
+            <div class="footer-social">
+                <p>&copy; 2025 Gamezzone. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
